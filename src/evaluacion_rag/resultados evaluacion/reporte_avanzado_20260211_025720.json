@@ -1,0 +1,128 @@
+{
+  "timestamp": "2026-02-11 02:48:51",
+  "total_casos": 15,
+  "latencia": {
+    "retrieve": {
+      "min": 0.009131431579589844,
+      "max": 0.07019782066345215,
+      "media": 0.016233992576599122,
+      "std": 0.018007310509934097
+    },
+    "rerank": {
+      "min": 4.087530136108398,
+      "max": 5.7281036376953125,
+      "media": 4.756718564033508,
+      "std": 0.5687841419794496
+    },
+    "generate": {
+      "min": 0.2526404857635498,
+      "max": 6.388543367385864,
+      "media": 1.26861412525177,
+      "std": 1.9370527948188163
+    },
+    "total": {
+      "min": 4.351386308670044,
+      "max": 11.384730815887451,
+      "media": 6.041566681861878,
+      "std": 2.2246980278119914
+    }
+  },
+  "cobertura_por_categoria": {
+    "Circuitos": {
+      "total_preguntas": 4,
+      "aciertos": 0,
+      "hit_rate": 0.0
+    },
+    "Pilotos": {
+      "total_preguntas": 5,
+      "aciertos": 0,
+      "hit_rate": 0.0
+    },
+    "Escuderías": {
+      "total_preguntas": 4,
+      "aciertos": 0,
+      "hit_rate": 0.0
+    },
+    "General": {
+      "total_preguntas": 1,
+      "aciertos": 0,
+      "hit_rate": 0.0
+    },
+    "Temporadas": {
+      "total_preguntas": 1,
+      "aciertos": 0,
+      "hit_rate": 0.0
+    }
+  },
+  "diversidad": {
+    "documentos_unicos": 65,
+    "total_queries": 15,
+    "ratio_diversidad": 4.333333333333333,
+    "evaluacion": "BUENA"
+  },
+  "consistencia": {
+    "media_similaridad": 0.9995569109916687,
+    "evaluacion": "EXCELENTE"
+  },
+  "confianza": {
+    "respuestas_desconocidas": 4,
+    "total_preguntas": 15,
+    "porcentaje": 26.666666666666668,
+    "evaluacion": "CONSERVADOR"
+  },
+  "errores": {
+    "RETRIEVAL_FAIL": 15
+  },
+  "detalles_errores": [
+    {
+      "pregunta": "¿Dónde está ubicado el circuito de Bakú?",
+      "tipo_error": "RETRIEVAL_FAIL",
+      "respuesta": "Bakú, Azerbaiyán."
+    },
+    {
+      "pregunta": "¿Cuál es la vuelta récord en el circuito de Bakú?",
+      "tipo_error": "RETRIEVAL_FAIL",
+      "respuesta": "1:43.009 (Fórmula 1) Charles Leclerc Ferrari (2019)"
+    },
+    {
+      "pregunta": "¿Quién es Lewis Hamilton y cuáles son sus logros principales",
+      "tipo_error": "RETRIEVAL_FAIL",
+      "respuesta": "Lewis Hamilton es un piloto de Fórmula 1 británico. Sus logros principales en F1 incluyen ser heptac"
+    },
+    {
+      "pregunta": "¿Qué información hay sobre la escudería Ferrari en F1?",
+      "tipo_error": "RETRIEVAL_FAIL",
+      "respuesta": "La escudería Ferrari es la división deportiva de automóviles Ferrari encargada de las competiciones "
+    },
+    {
+      "pregunta": "¿Quién es Max Verstappen y qué campeonatos ha ganado?",
+      "tipo_error": "RETRIEVAL_FAIL",
+      "respuesta": "Max Verstappen es un piloto de Fórmula 1."
+    },
+    {
+      "pregunta": "¿Cuál es el historial de Mercedes en Fórmula 1?",
+      "tipo_error": "RETRIEVAL_FAIL",
+      "respuesta": "Mercedes ganó nueve carreras en total, incluidas tres ganadas por el «Tipo Monza», lo que son las ún"
+    },
+    {
+      "pregunta": "¿Cómo se llama el circuito callejero en Bakú?",
+      "tipo_error": "RETRIEVAL_FAIL",
+      "respuesta": "El Circuito callejero de Bakú."
+    },
+    {
+      "pregunta": "¿Cuántos campeonatos ha ganado Red Bull Racing como equipo?",
+      "tipo_error": "RETRIEVAL_FAIL",
+      "respuesta": "No tengo información sobre eso."
+    },
+    {
+      "pregunta": "¿Quién es Carlos Sainz y para qué equipo corre?",
+      "tipo_error": "RETRIEVAL_FAIL",
+      "respuesta": "Carlos Sainz es un piloto de automovilismo español."
+    },
+    {
+      "pregunta": "¿Dónde está ubicado el circuito de Monza?",
+      "tipo_error": "RETRIEVAL_FAIL",
+      "respuesta": "No tengo información sobre eso."
+    }
+  ]
+}

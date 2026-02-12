@@ -1,0 +1,1238 @@
+{
+  "alain_prost.jpg": {
+    "piloto": "Alain Prost",
+    "escuderia": "Prost",
+    "pais": "Francia",
+    "tipo": "piloto",
+    "descripcion": "Retrato de Alain Prost, piloto de Fórmula 1"
+  },
+  "alain_prost_podium_mclaren.jpg": {
+    "piloto": "Alain Prost",
+    "escuderia": "Mclaren",
+    "pais": "Francia",
+    "tipo": "piloto",
+    "descripcion": "Alain Prost celebrando un podio con su equipo en la Fórmula 1"
+  },
+  "alain_prost_williams_1993.jpg": {
+    "piloto": "Alain Prost",
+    "escuderia": "Williams",
+    "pais": "Francia",
+    "tipo": "piloto",
+    "descripcion": "Alain Prost pilotando para Williams Racing"
+  },
+  "ayrton_senna.jpg": {
+    "piloto": "Ayrton Senna",
+    "escuderia": "Mclaren",
+    "pais": "Brasil",
+    "tipo": "piloto",
+    "descripcion": "Retrato de Ayrton Senna, piloto de Fórmula 1"
+  },
+  "ayrton_senna_mclaren_1990.jpg": {
+    "piloto": "Ayrton Senna",
+    "escuderia": "Mclaren",
+    "pais": "Brasil",
+    "tipo": "piloto",
+    "descripcion": "Ayrton Senna pilotando para el McLaren F1 Team"
+  },
+  "ayrton_senna_williams_1994.jpg": {
+    "piloto": "Ayrton Senna",
+    "escuderia": "Williams",
+    "pais": "Brasil",
+    "tipo": "piloto",
+    "descripcion": "Ayrton Senna pilotando para Williams Racing"
+  },
+  "brabham_alemania_1965_en_su_brabham.jpg": {
+    "piloto": "Desconocido",
+    "escuderia": "Brabham",
+    "pais": null,
+    "tipo": "piloto",
+    "descripcion": "Imagen de Fórmula 1: brabham alemania 1965 en su brabham"
+  },
+  "carlos_sainz.jpg": {
+    "piloto": "Carlos Sainz",
+    "escuderia": "Ferrari",
+    "pais": "España",
+    "tipo": "piloto",
+    "descripcion": "Retrato de Carlos Sainz, piloto de Fórmula 1"
+  },
+  "carlos_sainz_ferrari_pole_monza_2023.jpg": {
+    "piloto": "Carlos Sainz",
+    "escuderia": "Ferrari",
+    "pais": "España",
+    "tipo": "piloto",
+    "descripcion": "Carlos Sainz con el Ferrari de la Scuderia"
+  },
+  "carlos_sainz_williams_podium_qatar_2025.jpg": {
+    "piloto": "Carlos Sainz",
+    "escuderia": "Williams",
+    "pais": "España",
+    "tipo": "piloto",
+    "descripcion": "Carlos Sainz celebrando un podio con su equipo en la Fórmula 1"
+  },
+  "charles_leclerc.jpg": {
+    "piloto": "Charles Leclerc",
+    "escuderia": "Ferrari",
+    "pais": "Mónaco",
+    "tipo": "piloto",
+    "descripcion": "Retrato de Charles Leclerc, piloto de Fórmula 1"
+  },
+  "charles_leclerc_ferrari_2025.jpg": {
+    "piloto": "Charles Leclerc",
+    "escuderia": "Ferrari",
+    "pais": "Mónaco",
+    "tipo": "piloto",
+    "descripcion": "Charles Leclerc pilotando en la temporada 2025"
+  },
+  "charles_leclerc_podium_2025_ferrari.jpg": {
+    "piloto": "Charles Leclerc",
+    "escuderia": "Ferrari",
+    "pais": "Mónaco",
+    "tipo": "piloto",
+    "descripcion": "Charles Leclerc celebrando un podio con su equipo en la Fórmula 1"
+  },
+  "daniel_ricciardo.jpg": {
+    "piloto": "Daniel Ricciardo",
+    "escuderia": "Mclaren",
+    "pais": "Australia",
+    "tipo": "piloto",
+    "descripcion": "Retrato de Daniel Ricciardo, piloto de Fórmula 1"
+  },
+  "daniel_ricciardo_mclaren.jpg": {
+    "piloto": "Daniel Ricciardo",
+    "escuderia": "Mclaren",
+    "pais": "Australia",
+    "tipo": "piloto",
+    "descripcion": "Daniel Ricciardo pilotando para el McLaren F1 Team"
+  },
+  "daniel_ricciardo_podium_mclaren.jpg": {
+    "piloto": "Daniel Ricciardo",
+    "escuderia": "Mclaren",
+    "pais": "Australia",
+    "tipo": "piloto",
+    "descripcion": "Daniel Ricciardo celebrando un podio con su equipo en la Fórmula 1"
+  },
+  "david_coulthard.jpg": {
+    "piloto": "David Coulthard",
+    "escuderia": "Mclaren",
+    "pais": "Reino Unido",
+    "tipo": "piloto",
+    "descripcion": "Retrato de David Coulthard, piloto de Fórmula 1"
+  },
+  "david_coulthard_2001_mclaren.jpg": {
+    "piloto": "David Coulthard",
+    "escuderia": "Mclaren",
+    "pais": "Reino Unido",
+    "tipo": "piloto",
+    "descripcion": "David Coulthard pilotando para el McLaren F1 Team"
+  },
+  "david_coulthard_2003_mclaren.jpg": {
+    "piloto": "David Coulthard",
+    "escuderia": "Mclaren",
+    "pais": "Reino Unido",
+    "tipo": "piloto",
+    "descripcion": "David Coulthard pilotando para el McLaren F1 Team"
+  },
+  "felipe_massa.jpg": {
+    "piloto": "Felipe Massa",
+    "escuderia": "Ferrari",
+    "pais": "Brasil",
+    "tipo": "piloto",
+    "descripcion": "Retrato de Felipe Massa, piloto de Fórmula 1"
+  },
+  "felipe_massa_ferrari_2006.jpg": {
+    "piloto": "Felipe Massa",
+    "escuderia": "Ferrari",
+    "pais": "Brasil",
+    "tipo": "piloto",
+    "descripcion": "Felipe Massa con el Ferrari de la Scuderia"
+  },
+  "felipe_massa_williams.jpg": {
+    "piloto": "Felipe Massa",
+    "escuderia": "Williams",
+    "pais": "Brasil",
+    "tipo": "piloto",
+    "descripcion": "Felipe Massa pilotando para Williams Racing"
+  },
+  "fernando_alonso.jpg": {
+    "piloto": "Fernando Alonso",
+    "escuderia": "Renault",
+    "pais": "España",
+    "tipo": "piloto",
+    "descripcion": "Retrato de Fernando Alonso, piloto de Fórmula 1"
+  },
+  "fernando_alonso_2005_renault.jpg": {
+    "piloto": "Fernando Alonso",
+    "escuderia": "Renault",
+    "pais": "España",
+    "tipo": "piloto",
+    "descripcion": "Fernando Alonso en la Fórmula 1, año 2005"
+  },
+  "fernando_alonso_abu_dabi_2018_mclaren.jpg": {
+    "piloto": "Fernando Alonso",
+    "escuderia": "Mclaren",
+    "pais": "España",
+    "tipo": "piloto",
+    "descripcion": "Fernando Alonso pilotando para el McLaren F1 Team"
+  },
+  "george_russell.jpg": {
+    "piloto": "George Russell",
+    "escuderia": "Mercedes",
+    "pais": "Reino Unido",
+    "tipo": "piloto",
+    "descripcion": "Retrato de George Russell, piloto de Fórmula 1"
+  },
+  "george_russell_2024_mercedes.jpg": {
+    "piloto": "George Russell",
+    "escuderia": "Mercedes",
+    "pais": "Reino Unido",
+    "tipo": "piloto",
+    "descripcion": "George Russell pilotando en la temporada 2024"
+  },
+  "george_russell_canada_2025_mercedes.jpg": {
+    "piloto": "George Russell",
+    "escuderia": "Mercedes",
+    "pais": "Reino Unido",
+    "tipo": "piloto",
+    "descripcion": "George Russell pilotando en la temporada 2025"
+  },
+  "giancarlo_fisichella.jpg": {
+    "piloto": "Giancarlo Fisichella",
+    "escuderia": "Ferrari",
+    "pais": "Italia",
+    "tipo": "piloto",
+    "descripcion": "Retrato de Giancarlo Fisichella, piloto de Fórmula 1"
+  },
+  "giancarlo_fisichella_jordan_2003.jpg": {
+    "piloto": "Giancarlo Fisichella",
+    "escuderia": "Jordan",
+    "pais": "Italia",
+    "tipo": "piloto",
+    "descripcion": "Giancarlo Fisichella en la Fórmula 1, año 2003"
+  },
+  "giancarlo_fisichella_renault_2005.jpg": {
+    "piloto": "Giancarlo Fisichella",
+    "escuderia": "Renault",
+    "pais": "Italia",
+    "tipo": "piloto",
+    "descripcion": "Giancarlo Fisichella en la Fórmula 1, año 2005"
+  },
+  "gilles_villeneuve_1980.jpg": {
+    "piloto": "Gilles Villeneuve",
+    "escuderia": "Ferrari",
+    "pais": "Canadá",
+    "tipo": "piloto",
+    "descripcion": "Gilles Villeneuve en la Fórmula 1, año 1980"
+  },
+  "gilles_villeneuve_1981.jpg": {
+    "piloto": "Gilles Villeneuve",
+    "escuderia": "Ferrari",
+    "pais": "Canadá",
+    "tipo": "piloto",
+    "descripcion": "Gilles Villeneuve en la Fórmula 1, año 1981"
+  },
+  "gilles_villeneuve_ferrari.jpg": {
+    "piloto": "Gilles Villeneuve",
+    "escuderia": "Ferrari",
+    "pais": "Canadá",
+    "tipo": "piloto",
+    "descripcion": "Gilles Villeneuve con el Ferrari de la Scuderia"
+  },
+  "heikki_kovalainen.jpg": {
+    "piloto": "Heikki Kovalainen",
+    "escuderia": "Mclaren",
+    "pais": "Finlandia",
+    "tipo": "piloto",
+    "descripcion": "Retrato de Heikki Kovalainen, piloto de Fórmula 1"
+  },
+  "heikki_kovalainen_lotus_2011.jpg": {
+    "piloto": "Heikki Kovalainen",
+    "escuderia": "Lotus",
+    "pais": "Finlandia",
+    "tipo": "piloto",
+    "descripcion": "Heikki Kovalainen en la Fórmula 1, año 2011"
+  },
+  "heikki_kovalainen_renault_2007.jpg": {
+    "piloto": "Heikki Kovalainen",
+    "escuderia": "Renault",
+    "pais": "Finlandia",
+    "tipo": "piloto",
+    "descripcion": "Heikki Kovalainen en la Fórmula 1, año 2007"
+  },
+  "jack_brabham.jpg": {
+    "piloto": "Jack Brabham",
+    "escuderia": "Brabham",
+    "pais": "Australia",
+    "tipo": "piloto",
+    "descripcion": "Retrato de Jack Brabham, piloto de Fórmula 1"
+  },
+  "jack_brabham_1965.jpg": {
+    "piloto": "Jack Brabham",
+    "escuderia": "Brabham",
+    "pais": "Australia",
+    "tipo": "piloto",
+    "descripcion": "Jack Brabham en la Fórmula 1, año 1965"
+  },
+  "jackie_stewart.jpg": {
+    "piloto": "Jackie Stewart",
+    "escuderia": "Stewart",
+    "pais": "Escocia",
+    "tipo": "piloto",
+    "descripcion": "Retrato de Jackie Stewart, piloto de Fórmula 1"
+  },
+  "jackie_stewart_con_tyrrell_1971.jpg": {
+    "piloto": "Jackie Stewart",
+    "escuderia": "Stewart",
+    "pais": "Escocia",
+    "tipo": "piloto",
+    "descripcion": "Jackie Stewart en la Fórmula 1, año 1971"
+  },
+  "jackie_stewart_tyrrell_1972.jpg": {
+    "piloto": "Jackie Stewart",
+    "escuderia": "Stewart",
+    "pais": "Escocia",
+    "tipo": "piloto",
+    "descripcion": "Jackie Stewart en la Fórmula 1, año 1972"
+  },
+  "jacques_villeneuve.jpg": {
+    "piloto": "Jacques Villeneuve",
+    "escuderia": "Williams",
+    "pais": "Canadá",
+    "tipo": "piloto",
+    "descripcion": "Retrato de Jacques Villeneuve, piloto de Fórmula 1"
+  },
+  "jacques_villeneuve_1997_williams_world_champion.jpg": {
+    "piloto": "Jacques Villeneuve",
+    "escuderia": "Williams",
+    "pais": "Canadá",
+    "tipo": "piloto",
+    "descripcion": "Jacques Villeneuve pilotando para Williams Racing"
+  },
+  "jacques_villeneuve_2001_honda_podium.jpg": {
+    "piloto": "Jacques Villeneuve",
+    "escuderia": "Honda",
+    "pais": "Canadá",
+    "tipo": "piloto",
+    "descripcion": "Jacques Villeneuve celebrando un podio con su equipo en la Fórmula 1"
+  },
+  "james_hunt.jpg": {
+    "piloto": "James Hunt",
+    "escuderia": "Mclaren",
+    "pais": "Reino Unido",
+    "tipo": "piloto",
+    "descripcion": "Retrato de James Hunt, piloto de Fórmula 1"
+  },
+  "james_hunt_1976_mclaren_world_champion.jpg": {
+    "piloto": "James Hunt",
+    "escuderia": "Mclaren",
+    "pais": "Reino Unido",
+    "tipo": "piloto",
+    "descripcion": "James Hunt pilotando para el McLaren F1 Team"
+  },
+  "james_hunt_hesketh.jpg": {
+    "piloto": "James Hunt",
+    "escuderia": "Mclaren",
+    "pais": "Reino Unido",
+    "tipo": "piloto",
+    "descripcion": "Retrato de James Hunt, piloto de Fórmula 1"
+  },
+  "jenson_button.jpg": {
+    "piloto": "Jenson Button",
+    "escuderia": "Mclaren",
+    "pais": "Reino Unido",
+    "tipo": "piloto",
+    "descripcion": "Retrato de Jenson Button, piloto de Fórmula 1"
+  },
+  "jenson_button_mclaren_2010_podium.jpg": {
+    "piloto": "Jenson Button",
+    "escuderia": "Mclaren",
+    "pais": "Reino Unido",
+    "tipo": "piloto",
+    "descripcion": "Jenson Button celebrando un podio con su equipo en la Fórmula 1"
+  },
+  "jenson_button_mclaren_2011.jpg": {
+    "piloto": "Jenson Button",
+    "escuderia": "Mclaren",
+    "pais": "Reino Unido",
+    "tipo": "piloto",
+    "descripcion": "Jenson Button pilotando para el McLaren F1 Team"
+  },
+  "jochen_rindt.jpg": {
+    "piloto": "Jochen Rindt",
+    "escuderia": "Lotus",
+    "pais": "Austria",
+    "tipo": "piloto",
+    "descripcion": "Retrato de Jochen Rindt, piloto de Fórmula 1"
+  },
+  "jochen_rindt_2.jpg": {
+    "piloto": "Jochen Rindt",
+    "escuderia": "Lotus",
+    "pais": "Austria",
+    "tipo": "piloto",
+    "descripcion": "Retrato de Jochen Rindt, piloto de Fórmula 1"
+  },
+  "jochen_rindt_en_su_lotus_1970.jpg": {
+    "piloto": "Jochen Rindt",
+    "escuderia": "Lotus",
+    "pais": "Austria",
+    "tipo": "piloto",
+    "descripcion": "Jochen Rindt en la Fórmula 1, año 1970"
+  },
+  "juan_manuel_fangio.jpg": {
+    "piloto": "Juan Manuel Fangio",
+    "escuderia": "Mercedes",
+    "pais": "Argentina",
+    "tipo": "piloto",
+    "descripcion": "Retrato de Juan Manuel Fangio, piloto de Fórmula 1"
+  },
+  "juan_manuel_fangio_alfa_romeo.jpg": {
+    "piloto": "Juan Manuel Fangio",
+    "escuderia": "Alfa Romeo",
+    "pais": "Argentina",
+    "tipo": "piloto",
+    "descripcion": "Retrato de Juan Manuel Fangio, piloto de Fórmula 1"
+  },
+  "juan_manuel_fangio_mercedes_1955.jpg": {
+    "piloto": "Juan Manuel Fangio",
+    "escuderia": "Mercedes",
+    "pais": "Argentina",
+    "tipo": "piloto",
+    "descripcion": "Juan Manuel Fangio con el Mercedes-AMG F1"
+  },
+  "juan_pablo_montoya.jpg": {
+    "piloto": "Juan Pablo Montoya",
+    "escuderia": "Williams",
+    "pais": "Colombia",
+    "tipo": "piloto",
+    "descripcion": "Retrato de Juan Pablo Montoya, piloto de Fórmula 1"
+  },
+  "juan_pablo_montoya_bmw_williams_2002.jpg": {
+    "piloto": "Juan Pablo Montoya",
+    "escuderia": "Williams",
+    "pais": "Colombia",
+    "tipo": "piloto",
+    "descripcion": "Juan Pablo Montoya pilotando para Williams Racing"
+  },
+  "juan_pablo_montoya_mclaren.jpg": {
+    "piloto": "Juan Pablo Montoya",
+    "escuderia": "Mclaren",
+    "pais": "Colombia",
+    "tipo": "piloto",
+    "descripcion": "Juan Pablo Montoya pilotando para el McLaren F1 Team"
+  },
+  "keke_rosberg.jpg": {
+    "piloto": "Keke Rosberg",
+    "escuderia": "Mclaren",
+    "pais": "Finlandia",
+    "tipo": "piloto",
+    "descripcion": "Retrato de Keke Rosberg, piloto de Fórmula 1"
+  },
+  "keke_rosberg_mclaren.jpg": {
+    "piloto": "Keke Rosberg",
+    "escuderia": "Mclaren",
+    "pais": "Finlandia",
+    "tipo": "piloto",
+    "descripcion": "Keke Rosberg pilotando para el McLaren F1 Team"
+  },
+  "keke_rosberg_podium_dallas_1984_mclaren.jpg": {
+    "piloto": "Keke Rosberg",
+    "escuderia": "Mclaren",
+    "pais": "Finlandia",
+    "tipo": "piloto",
+    "descripcion": "Keke Rosberg celebrando un podio con su equipo en la Fórmula 1"
+  },
+  "kimi_raikkonen_ferrari_2017.jpg": {
+    "piloto": "Kimi Raikkonen",
+    "escuderia": "Ferrari",
+    "pais": "Finlandia",
+    "tipo": "piloto",
+    "descripcion": "Kimi Raikkonen con el Ferrari de la Scuderia"
+  },
+  "kimi_raikkonen_lotus_2012_podium.jpg": {
+    "piloto": "Kimi Raikkonen",
+    "escuderia": "Lotus",
+    "pais": "Finlandia",
+    "tipo": "piloto",
+    "descripcion": "Kimi Raikkonen celebrando un podio con su equipo en la Fórmula 1"
+  },
+  "kimi_raikonen.jpg": {
+    "piloto": "Desconocido",
+    "escuderia": null,
+    "pais": null,
+    "tipo": "piloto",
+    "descripcion": "Imagen de Fórmula 1: kimi raikonen"
+  },
+  "lando_norris.jpg": {
+    "piloto": "Lando Norris",
+    "escuderia": "Mclaren",
+    "pais": "Reino Unido",
+    "tipo": "piloto",
+    "descripcion": "Retrato de Lando Norris, piloto de Fórmula 1"
+  },
+  "lando_norris_belgica_2024.jpg": {
+    "piloto": "Lando Norris",
+    "escuderia": "Mclaren",
+    "pais": "Reino Unido",
+    "tipo": "piloto",
+    "descripcion": "Lando Norris pilotando en la temporada 2024"
+  },
+  "lando_norris_podium_great_britain_2025.jpg": {
+    "piloto": "Lando Norris",
+    "escuderia": "Mclaren",
+    "pais": "Reino Unido",
+    "tipo": "piloto",
+    "descripcion": "Lando Norris celebrando un podio con su equipo en la Fórmula 1"
+  },
+  "lewis_hamilton.jpg": {
+    "piloto": "Lewis Hamilton",
+    "escuderia": "Mercedes",
+    "pais": "Reino Unido",
+    "tipo": "piloto",
+    "descripcion": "Retrato de Lewis Hamilton, piloto de Fórmula 1"
+  },
+  "lewis_hamilton_ferrari_2025.jpg": {
+    "piloto": "Lewis Hamilton",
+    "escuderia": "Ferrari",
+    "pais": "Reino Unido",
+    "tipo": "piloto",
+    "descripcion": "Lewis Hamilton pilotando en la temporada 2025"
+  },
+  "lewis_hamilton_turquia_2020_mercedes.jpg": {
+    "piloto": "Lewis Hamilton",
+    "escuderia": "Mercedes",
+    "pais": "Reino Unido",
+    "tipo": "piloto",
+    "descripcion": "Lewis Hamilton con el Mercedes-AMG F1"
+  },
+  "mark_webber.jpg": {
+    "piloto": "Mark Webber",
+    "escuderia": "Red Bull Racing",
+    "pais": "Australia",
+    "tipo": "piloto",
+    "descripcion": "Retrato de Mark Webber, piloto de Fórmula 1"
+  },
+  "mark_webber_fernando_alonso_bahrain_2010.jpg": {
+    "piloto": "Fernando Alonso",
+    "escuderia": "Renault",
+    "pais": "España",
+    "tipo": "piloto",
+    "descripcion": "Fernando Alonso en la Fórmula 1, año 2010"
+  },
+  "mark_webber_red_bull_2011.jpg": {
+    "piloto": "Mark Webber",
+    "escuderia": "Red Bull Racing",
+    "pais": "Australia",
+    "tipo": "piloto",
+    "descripcion": "Mark Webber en el Red Bull Racing"
+  },
+  "max_verstappen.jpg": {
+    "piloto": "Max Verstappen",
+    "escuderia": "Red Bull Racing",
+    "pais": "Países Bajos",
+    "tipo": "piloto",
+    "descripcion": "Retrato de Max Verstappen, piloto de Fórmula 1"
+  },
+  "max_verstappen_2024_red_bull.jpg": {
+    "piloto": "Max Verstappen",
+    "escuderia": "Red Bull Racing",
+    "pais": "Países Bajos",
+    "tipo": "piloto",
+    "descripcion": "Max Verstappen pilotando en la temporada 2024"
+  },
+  "max_verstappen_abu_dabi_2021_red_bull.jpg": {
+    "piloto": "Max Verstappen",
+    "escuderia": "Red Bull Racing",
+    "pais": "Países Bajos",
+    "tipo": "piloto",
+    "descripcion": "Max Verstappen en el Red Bull Racing"
+  },
+  "michael_schumacher.jpg": {
+    "piloto": "Michael Schumacher",
+    "escuderia": "Ferrari",
+    "pais": "Alemania",
+    "tipo": "piloto",
+    "descripcion": "Retrato de Michael Schumacher, piloto de Fórmula 1"
+  },
+  "michael_schumacher_2010_mercedes.jpg": {
+    "piloto": "Michael Schumacher",
+    "escuderia": "Mercedes",
+    "pais": "Alemania",
+    "tipo": "piloto",
+    "descripcion": "Michael Schumacher con el Mercedes-AMG F1"
+  },
+  "michael_schumacher_belgica_2004_podium.jpg": {
+    "piloto": "Michael Schumacher",
+    "escuderia": "Ferrari",
+    "pais": "Alemania",
+    "tipo": "piloto",
+    "descripcion": "Michael Schumacher celebrando un podio con su equipo en la Fórmula 1"
+  },
+  "mika_hakkinen_1997_mclaren.jpg": {
+    "piloto": "Mika Hakkinen",
+    "escuderia": "Mclaren",
+    "pais": "Finlandia",
+    "tipo": "piloto",
+    "descripcion": "Mika Hakkinen pilotando para el McLaren F1 Team"
+  },
+  "mika_hakkinen_2000_mclaren.jpg": {
+    "piloto": "Mika Hakkinen",
+    "escuderia": "Mclaren",
+    "pais": "Finlandia",
+    "tipo": "piloto",
+    "descripcion": "Mika Hakkinen pilotando para el McLaren F1 Team"
+  },
+  "mikka_hakkinen.jpg": {
+    "piloto": "Desconocido",
+    "escuderia": null,
+    "pais": null,
+    "tipo": "piloto",
+    "descripcion": "Imagen de Fórmula 1: mikka hakkinen"
+  },
+  "nico_rosberg.jpg": {
+    "piloto": "Nico Rosberg",
+    "escuderia": "Mercedes",
+    "pais": "Alemania",
+    "tipo": "piloto",
+    "descripcion": "Retrato de Nico Rosberg, piloto de Fórmula 1"
+  },
+  "nico_rosberg_abu_dabi_2016_world_champion_mercedes.jpg": {
+    "piloto": "Nico Rosberg",
+    "escuderia": "Mercedes",
+    "pais": "Alemania",
+    "tipo": "piloto",
+    "descripcion": "Nico Rosberg con el Mercedes-AMG F1"
+  },
+  "nico_rosberg_podium_china_2016_mercedes.jpg": {
+    "piloto": "Nico Rosberg",
+    "escuderia": "Mercedes",
+    "pais": "Alemania",
+    "tipo": "piloto",
+    "descripcion": "Nico Rosberg celebrando un podio con su equipo en la Fórmula 1"
+  },
+  "nigel_mansell.jpg": {
+    "piloto": "Nigel Mansell",
+    "escuderia": "Williams",
+    "pais": "Reino Unido",
+    "tipo": "piloto",
+    "descripcion": "Retrato de Nigel Mansell, piloto de Fórmula 1"
+  },
+  "nigel_mansell_ferrari.jpg": {
+    "piloto": "Nigel Mansell",
+    "escuderia": "Ferrari",
+    "pais": "Reino Unido",
+    "tipo": "piloto",
+    "descripcion": "Nigel Mansell con el Ferrari de la Scuderia"
+  },
+  "nigel_mansell_mcalren.jpg": {
+    "piloto": "Nigel Mansell",
+    "escuderia": "Williams",
+    "pais": "Reino Unido",
+    "tipo": "piloto",
+    "descripcion": "Retrato de Nigel Mansell, piloto de Fórmula 1"
+  },
+  "niki_lauda.jpg": {
+    "piloto": "Niki Lauda",
+    "escuderia": "Ferrari",
+    "pais": "Austria",
+    "tipo": "piloto",
+    "descripcion": "Retrato de Niki Lauda, piloto de Fórmula 1"
+  },
+  "niki_lauda_parlamat_1978.jpg": {
+    "piloto": "Niki Lauda",
+    "escuderia": "Ferrari",
+    "pais": "Austria",
+    "tipo": "piloto",
+    "descripcion": "Niki Lauda en la Fórmula 1, año 1978"
+  },
+  "niki_lauda_post_accidente.jpg": {
+    "piloto": "Niki Lauda",
+    "escuderia": "Ferrari",
+    "pais": "Austria",
+    "tipo": "piloto",
+    "descripcion": "Retrato de Niki Lauda, piloto de Fórmula 1"
+  },
+  "oscar_piastri.jpg": {
+    "piloto": "Oscar Piastri",
+    "escuderia": "Mclaren",
+    "pais": "Australia",
+    "tipo": "piloto",
+    "descripcion": "Retrato de Oscar Piastri, piloto de Fórmula 1"
+  },
+  "oscar_piastri_2025_hungary_win.jpg": {
+    "piloto": "Oscar Piastri",
+    "escuderia": "Mclaren",
+    "pais": "Australia",
+    "tipo": "piloto",
+    "descripcion": "Oscar Piastri celebrando un podio con su equipo en la Fórmula 1"
+  },
+  "oscar_piastri_2025_podium.jpg": {
+    "piloto": "Oscar Piastri",
+    "escuderia": "Mclaren",
+    "pais": "Australia",
+    "tipo": "piloto",
+    "descripcion": "Oscar Piastri celebrando un podio con su equipo en la Fórmula 1"
+  },
+  "pierre_gasly.jpg": {
+    "piloto": "Pierre Gasly",
+    "escuderia": "Alpine",
+    "pais": "Francia",
+    "tipo": "piloto",
+    "descripcion": "Retrato de Pierre Gasly, piloto de Fórmula 1"
+  },
+  "pierre_gasly_alpha_tauri.jpg": {
+    "piloto": "Pierre Gasly",
+    "escuderia": "Alpine",
+    "pais": "Francia",
+    "tipo": "piloto",
+    "descripcion": "Retrato de Pierre Gasly, piloto de Fórmula 1"
+  },
+  "pierre_gasly_alpine.jpg": {
+    "piloto": "Pierre Gasly",
+    "escuderia": "Alpine",
+    "pais": "Francia",
+    "tipo": "piloto",
+    "descripcion": "Retrato de Pierre Gasly, piloto de Fórmula 1"
+  },
+  "robert_kubica.jpg": {
+    "piloto": "Robert Kubica",
+    "escuderia": "Williams",
+    "pais": "Polonia",
+    "tipo": "piloto",
+    "descripcion": "Retrato de Robert Kubica, piloto de Fórmula 1"
+  },
+  "robert_kubica_bmw_2006.jpg": {
+    "piloto": "Robert Kubica",
+    "escuderia": "Williams",
+    "pais": "Polonia",
+    "tipo": "piloto",
+    "descripcion": "Robert Kubica en la Fórmula 1, año 2006"
+  },
+  "robert_kubica_williams_2019.jpg": {
+    "piloto": "Robert Kubica",
+    "escuderia": "Williams",
+    "pais": "Polonia",
+    "tipo": "piloto",
+    "descripcion": "Robert Kubica pilotando para Williams Racing"
+  },
+  "rubens_barrichello.jpg": {
+    "piloto": "Rubens Barrichello",
+    "escuderia": "Ferrari",
+    "pais": "Brasil",
+    "tipo": "piloto",
+    "descripcion": "Retrato de Rubens Barrichello, piloto de Fórmula 1"
+  },
+  "rubens_barrichello_brawn_gp_2009.jpg": {
+    "piloto": "Rubens Barrichello",
+    "escuderia": "Brawn Gp",
+    "pais": "Brasil",
+    "tipo": "piloto",
+    "descripcion": "Rubens Barrichello en la Fórmula 1, año 2009"
+  },
+  "rubens_barrichello_honda_2008.jpg": {
+    "piloto": "Rubens Barrichello",
+    "escuderia": "Honda",
+    "pais": "Brasil",
+    "tipo": "piloto",
+    "descripcion": "Rubens Barrichello en la Fórmula 1, año 2008"
+  },
+  "sebastian_vettel.jpg": {
+    "piloto": "Sebastian Vettel",
+    "escuderia": "Red Bull Racing",
+    "pais": "Alemania",
+    "tipo": "piloto",
+    "descripcion": "Retrato de Sebastian Vettel, piloto de Fórmula 1"
+  },
+  "sebastian_vettel_ferrari_2020.jpg": {
+    "piloto": "Sebastian Vettel",
+    "escuderia": "Ferrari",
+    "pais": "Alemania",
+    "tipo": "piloto",
+    "descripcion": "Sebastian Vettel con el Ferrari de la Scuderia"
+  },
+  "sebastian_vettel_win_malaysia_2015.jpg": {
+    "piloto": "Sebastian Vettel",
+    "escuderia": "Red Bull Racing",
+    "pais": "Alemania",
+    "tipo": "piloto",
+    "descripcion": "Sebastian Vettel celebrando un podio con su equipo en la Fórmula 1"
+  },
+  "sergio_perez.jpg": {
+    "piloto": "Sergio Perez",
+    "escuderia": "Red Bull Racing",
+    "pais": "México",
+    "tipo": "piloto",
+    "descripcion": "Retrato de Sergio Perez, piloto de Fórmula 1"
+  },
+  "sergio_perez_red_bull_2024.jpg": {
+    "piloto": "Sergio Perez",
+    "escuderia": "Red Bull Racing",
+    "pais": "México",
+    "tipo": "piloto",
+    "descripcion": "Sergio Perez pilotando en la temporada 2024"
+  },
+  "sergio_perez_win_bahrain_2020.jpg": {
+    "piloto": "Sergio Perez",
+    "escuderia": "Red Bull Racing",
+    "pais": "México",
+    "tipo": "piloto",
+    "descripcion": "Sergio Perez celebrando un podio con su equipo en la Fórmula 1"
+  },
+  "valteri_bottas_mercedes_2020.jpg": {
+    "piloto": "Desconocido",
+    "escuderia": "Mercedes",
+    "pais": null,
+    "tipo": "piloto",
+    "descripcion": "Imagen de Fórmula 1: valteri bottas mercedes 2020"
+  },
+  "valteri_bottas_sauber_2024.jpg": {
+    "piloto": "Desconocido",
+    "escuderia": "Sauber",
+    "pais": null,
+    "tipo": "piloto",
+    "descripcion": "Imagen de Fórmula 1: valteri bottas sauber 2024"
+  },
+  "valtteri_bottas.jpg": {
+    "piloto": "Valtteri Bottas",
+    "escuderia": "Mercedes",
+    "pais": "Finlandia",
+    "tipo": "piloto",
+    "descripcion": "Retrato de Valtteri Bottas, piloto de Fórmula 1"
+  },
+  "alfa_romeo.jpg": {
+    "escuderia": "Alfa Romeo",
+    "tipo": "escuderia",
+    "descripcion": "Logo oficial de Alfa Romeo"
+  },
+  "alpine_logo.jpg": {
+    "escuderia": "alpine",
+    "tipo": "escuderia",
+    "descripcion": "Logo oficial de Alpine"
+  },
+  "arrows_logo.jpg": {
+    "escuderia": "Arrows Logo",
+    "tipo": "escuderia",
+    "descripcion": "Logo oficial de Arrows Logo"
+  },
+  "aston_martin_logo.jpg": {
+    "escuderia": "Aston Martin Logo",
+    "tipo": "escuderia",
+    "descripcion": "Logo oficial de Aston Martin Logo"
+  },
+  "audi_logo.jpg": {
+    "escuderia": "audi",
+    "tipo": "escuderia",
+    "descripcion": "Logo oficial de Audi"
+  },
+  "bmw_williams.jpg": {
+    "escuderia": "williams",
+    "tipo": "escuderia",
+    "descripcion": "Imagen del equipo Williams en la Fórmula 1"
+  },
+  "brm_logo.jpg": {
+    "escuderia": "brm",
+    "tipo": "escuderia",
+    "descripcion": "Logo oficial de Brm"
+  },
+  "cadillac_logo.jpg": {
+    "escuderia": "cadillac",
+    "tipo": "escuderia",
+    "descripcion": "Logo oficial de Cadillac"
+  },
+  "force_india.jpg": {
+    "escuderia": "Force India",
+    "tipo": "escuderia",
+    "descripcion": "Logo oficial de Force India"
+  },
+  "haas_logo.jpg": {
+    "escuderia": "haas",
+    "tipo": "escuderia",
+    "descripcion": "Logo oficial de Haas"
+  },
+  "honda_logo.jpg": {
+    "escuderia": "honda",
+    "tipo": "escuderia",
+    "descripcion": "Logo oficial de Honda"
+  },
+  "jordan_logo.jpg": {
+    "escuderia": "jordan",
+    "tipo": "escuderia",
+    "descripcion": "Logo oficial de Jordan"
+  },
+  "lola_mastercard_logo.jpg": {
+    "escuderia": "Lola Mastercard Logo",
+    "tipo": "escuderia",
+    "descripcion": "Logo oficial de Lola Mastercard Logo"
+  },
+  "lotus_f1_team.jpg": {
+    "escuderia": "lotus",
+    "tipo": "escuderia",
+    "descripcion": "Imagen del equipo Lotus en la Fórmula 1"
+  },
+  "lotus_racing_logo.jpg": {
+    "escuderia": "lotus",
+    "tipo": "escuderia",
+    "descripcion": "Logo oficial de Lotus"
+  },
+  "march_logo.jpg": {
+    "escuderia": "March Logo",
+    "tipo": "escuderia",
+    "descripcion": "Logo oficial de March Logo"
+  },
+  "maserati_logo.jpg": {
+    "escuderia": "Maserati Logo",
+    "tipo": "escuderia",
+    "descripcion": "Logo oficial de Maserati Logo"
+  },
+  "mclaren_logo.jpg": {
+    "escuderia": "mclaren",
+    "tipo": "escuderia",
+    "descripcion": "Logo oficial de Mclaren"
+  },
+  "mercedes_logo.jpg": {
+    "escuderia": "mercedes",
+    "tipo": "escuderia",
+    "descripcion": "Logo oficial de Mercedes"
+  },
+  "midland_logo.jpg": {
+    "escuderia": "Midland Logo",
+    "tipo": "escuderia",
+    "descripcion": "Logo oficial de Midland Logo"
+  },
+  "prost_logo.jpg": {
+    "escuderia": "Prost Logo",
+    "tipo": "escuderia",
+    "descripcion": "Logo oficial de Prost Logo"
+  },
+  "racing_point_logo.jpg": {
+    "escuderia": "Racing Point Logo",
+    "tipo": "escuderia",
+    "descripcion": "Logo oficial de Racing Point Logo"
+  },
+  "red_bull_logo.jpg": {
+    "escuderia": "Red Bull Logo",
+    "tipo": "escuderia",
+    "descripcion": "Logo oficial de Red Bull Logo"
+  },
+  "renault_logo.jpg": {
+    "escuderia": "renault",
+    "tipo": "escuderia",
+    "descripcion": "Logo oficial de Renault"
+  },
+  "sauber_logo.jpg": {
+    "escuderia": "sauber",
+    "tipo": "escuderia",
+    "descripcion": "Logo oficial de Sauber"
+  },
+  "scuderia_ferrari_logo.jpg": {
+    "escuderia": "ferrari",
+    "tipo": "escuderia",
+    "descripcion": "Logo oficial de Ferrari"
+  },
+  "spyker_logo.jpg": {
+    "escuderia": "Spyker Logo",
+    "tipo": "escuderia",
+    "descripcion": "Logo oficial de Spyker Logo"
+  },
+  "stewart_logo.jpg": {
+    "escuderia": "Stewart Logo",
+    "tipo": "escuderia",
+    "descripcion": "Logo oficial de Stewart Logo"
+  },
+  "super_aguri_logo.jpg": {
+    "escuderia": "Super Aguri Logo",
+    "tipo": "escuderia",
+    "descripcion": "Logo oficial de Super Aguri Logo"
+  },
+  "team_lotus_logo.jpg": {
+    "escuderia": "lotus",
+    "tipo": "escuderia",
+    "descripcion": "Logo oficial de Lotus"
+  },
+  "toyota_logo.jpg": {
+    "escuderia": "toyota",
+    "tipo": "escuderia",
+    "descripcion": "Logo oficial de Toyota"
+  },
+  "williams_racing_logo.jpg": {
+    "escuderia": "williams",
+    "tipo": "escuderia",
+    "descripcion": "Logo oficial de Williams"
+  },
+  "abu_dabi_layout.jpg": {
+    "pais": "Emiratos Árabes Unidos",
+    "circuito": "Yas Marina",
+    "tipo": "circuito",
+    "descripcion": "Mapa del trazado del Circuito de Yas Marina, Emiratos Árabes Unidos"
+  },
+  "albert_park__asutralia_layout.jpg": {
+    "pais": "Australia",
+    "circuito": "Albert Park",
+    "tipo": "circuito",
+    "descripcion": "Mapa del trazado del Circuito de Albert Park, Australia"
+  },
+  "bahrain_layout.jpg": {
+    "pais": "Bahréin",
+    "circuito": "Sakhir",
+    "tipo": "circuito",
+    "descripcion": "Mapa del trazado del Circuito de Sakhir, Bahréin"
+  },
+  "baku_layout.jpg": {
+    "pais": "Azerbaiyán",
+    "circuito": "Baku City Circuit",
+    "tipo": "circuito",
+    "descripcion": "Mapa del trazado del Circuito de Baku City Circuit, Azerbaiyán"
+  },
+  "barcelona_layout.jpg": {
+    "pais": "España",
+    "circuito": "Circuit de Barcelona-Catalunya",
+    "tipo": "circuito",
+    "descripcion": "Mapa del trazado del Circuito de Circuit de Barcelona-Catalunya, España"
+  },
+  "interlagos_layout.jpg": {
+    "pais": "Brasil",
+    "circuito": "Interlagos",
+    "tipo": "circuito",
+    "descripcion": "Mapa del trazado del Circuito de Interlagos, Brasil"
+  },
+  "madring_layout.jpg": {
+    "pais": null,
+    "circuito": "madring layout",
+    "tipo": "circuito",
+    "descripcion": "Mapa del trazado del Circuito de madring layout"
+  },
+  "mexico_layout.jpg": {
+    "pais": "México",
+    "circuito": "Hermanos Rodríguez",
+    "tipo": "circuito",
+    "descripcion": "Mapa del trazado del Circuito de Hermanos Rodríguez, México"
+  },
+  "monza_layout.jpg": {
+    "pais": "Italia",
+    "circuito": "Monza",
+    "tipo": "circuito",
+    "descripcion": "Mapa del trazado del Circuito de Monza, Italia"
+  },
+  "silverstone_layout.jpg": {
+    "pais": "Reino Unido",
+    "circuito": "Silverstone",
+    "tipo": "circuito",
+    "descripcion": "Mapa del trazado del Circuito de Silverstone, Reino Unido"
+  },
+  "spa_francorchamps_layout.jpg": {
+    "pais": "Bélgica",
+    "circuito": "Spa-Francorchamps",
+    "tipo": "circuito",
+    "descripcion": "Mapa del trazado del Circuito de Spa-Francorchamps, Bélgica"
+  },
+  "yeda_layout.jpg": {
+    "pais": "Arabia Saudí",
+    "circuito": "Jeddah Corniche",
+    "tipo": "circuito",
+    "descripcion": "Mapa del trazado del Circuito de Jeddah Corniche, Arabia Saudí"
+  },
+  "monaco_layout.png": {
+    "pais": "Mónaco",
+    "circuito": "Montecarlo",
+    "tipo": "circuito",
+    "descripcion": "Mapa del trazado del Circuito de Montecarlo, Mónaco"
+  },
+  "brawn_gp_01.jpg": {
+    "escuderia": "Brawn Gp",
+    "piloto": null,
+    "pais": null,
+    "circuito": null,
+    "año": null,
+    "tipo": "coche",
+    "modelo": null,
+    "descripcion": "Monoposat de F1 del equipo Brawn Gp en acción durante carrera"
+  },
+  "ferrari_312_t2_1977.jpg": {
+    "escuderia": "Ferrari",
+    "piloto": null,
+    "pais": null,
+    "circuito": null,
+    "año": 1977,
+    "tipo": "coche",
+    "modelo": null,
+    "descripcion": "Monoposat de F1 del equipo Ferrari, temporada 1977 en acción durante carrera"
+  },
+  "ferrari_312T_1975.jpg": {
+    "escuderia": "Ferrari",
+    "piloto": null,
+    "pais": null,
+    "circuito": null,
+    "año": 1975,
+    "tipo": "coche",
+    "modelo": null,
+    "descripcion": "Monoposat de F1 del equipo Ferrari, temporada 1975 en acción durante carrera"
+  },
+  "ferrari_f2003ga_gp_brasil_2003.jpg": {
+    "escuderia": "Ferrari",
+    "piloto": null,
+    "pais": null,
+    "circuito": null,
+    "año": 2003,
+    "tipo": "coche",
+    "modelo": "F2003",
+    "descripcion": "Monoposat de F1 F2003 del equipo Ferrari, temporada 2003 en acción durante carrera"
+  },
+  "ferrari_sf23_monza_2023.jpg": {
+    "escuderia": "Ferrari",
+    "piloto": null,
+    "pais": "Italia",
+    "circuito": "Monza",
+    "año": 2023,
+    "tipo": "coche",
+    "modelo": "SF23",
+    "descripcion": "Monoposat de F1 SF23 del equipo Ferrari en el Circuito de Monza, temporada 2023 en acción durante carrera"
+  },
+  "ferrari_sf25_gp_imola_2025.jpg": {
+    "escuderia": "Ferrari",
+    "piloto": null,
+    "pais": null,
+    "circuito": null,
+    "año": 2025,
+    "tipo": "coche",
+    "modelo": "SF25",
+    "descripcion": "Monoposat de F1 SF25 del equipo Ferrari, temporada 2025 en acción durante carrera"
+  },
+  "ferrari_sf71h_germany_gp_2018.jpg": {
+    "escuderia": "Ferrari",
+    "piloto": null,
+    "pais": null,
+    "circuito": null,
+    "año": 2018,
+    "tipo": "coche",
+    "modelo": "SF71",
+    "descripcion": "Monoposat de F1 SF71 del equipo Ferrari, temporada 2018 en acción durante carrera"
+  },
+  "mclaren_mcl39_gp_qatar_2025.jpg": {
+    "escuderia": "Mclaren",
+    "piloto": null,
+    "pais": null,
+    "circuito": null,
+    "año": 2025,
+    "tipo": "coche",
+    "modelo": "MCL39",
+    "descripcion": "Monoposat de F1 MCL39 del equipo Mclaren, temporada 2025 en acción durante carrera"
+  },
+  "mclaren_mp4_22_gp_monaco_2007.jpg": {
+    "escuderia": "Mclaren",
+    "piloto": null,
+    "pais": "Mónaco",
+    "circuito": "Montecarlo",
+    "año": 2007,
+    "tipo": "coche",
+    "modelo": null,
+    "descripcion": "Monoposat de F1 del equipo Mclaren en el Circuito de Montecarlo, temporada 2007 en acción durante carrera"
+  },
+  "mclaren_mp4_2_1984_1985_1986.jpg": {
+    "escuderia": "Mclaren",
+    "piloto": null,
+    "pais": null,
+    "circuito": null,
+    "año": 1986,
+    "tipo": "coche",
+    "modelo": null,
+    "descripcion": "Monoposat de F1 del equipo Mclaren, temporada 1986 en acción durante carrera"
+  },
+  "mclaren_mp4_4_1988.jpg": {
+    "escuderia": "Mclaren",
+    "piloto": null,
+    "pais": null,
+    "circuito": null,
+    "año": 1988,
+    "tipo": "coche",
+    "modelo": null,
+    "descripcion": "Monoposat de F1 del equipo Mclaren, temporada 1988 en acción durante carrera"
+  },
+  "mercedes_f1_w06_silverstone_gp_2015.jpg": {
+    "escuderia": "Mercedes",
+    "piloto": null,
+    "pais": "Reino Unido",
+    "circuito": "Silverstone",
+    "año": 2015,
+    "tipo": "coche",
+    "modelo": "F1_W06",
+    "descripcion": "Monoposat de F1 F1_W06 del equipo Mercedes en el Circuito de Silverstone, temporada 2015 en acción durante carrera"
+  },
+  "mercedes_w16_gp_japon_2025.jpg": {
+    "escuderia": "Mercedes",
+    "piloto": null,
+    "pais": null,
+    "circuito": null,
+    "año": 2025,
+    "tipo": "coche",
+    "modelo": "W16",
+    "descripcion": "Monoposat de F1 W16 del equipo Mercedes, temporada 2025 en acción durante carrera"
+  },
+  "red_bull_rb19_monaco_2023.jpg": {
+    "escuderia": "Red Bull Racing",
+    "piloto": null,
+    "pais": "Mónaco",
+    "circuito": "Montecarlo",
+    "año": 2023,
+    "tipo": "coche",
+    "modelo": "RB19",
+    "descripcion": "Monoposat de F1 RB19 del equipo Red Bull Racing en el Circuito de Montecarlo, temporada 2023 en acción durante carrera"
+  },
+  "red_bull_rb1_2005.jpg": {
+    "escuderia": "Red Bull Racing",
+    "piloto": null,
+    "pais": null,
+    "circuito": null,
+    "año": 2005,
+    "tipo": "coche",
+    "modelo": "RB1",
+    "descripcion": "Monoposat de F1 RB1 del equipo Red Bull Racing, temporada 2005 en acción durante carrera"
+  },
+  "red_bull_rb8_spanish_gp_2012.jpg": {
+    "escuderia": "Red Bull Racing",
+    "piloto": null,
+    "pais": null,
+    "circuito": null,
+    "año": 2012,
+    "tipo": "coche",
+    "modelo": "RB8",
+    "descripcion": "Monoposat de F1 RB8 del equipo Red Bull Racing, temporada 2012 en acción durante carrera"
+  },
+  "renault_r26_gp_brasil_2006.jpg": {
+    "escuderia": "Renault",
+    "piloto": null,
+    "pais": null,
+    "circuito": null,
+    "año": 2006,
+    "tipo": "coche",
+    "modelo": null,
+    "descripcion": "Monoposat de F1 del equipo Renault, temporada 2006 en acción durante carrera"
+  },
+  "valtteri_bottas_en_el_cadillac_ca01_2026.jpg": {
+    "escuderia": "Cadillac",
+    "piloto": "Valtteri Bottas",
+    "pais": null,
+    "circuito": null,
+    "año": 2026,
+    "tipo": "coche",
+    "modelo": null,
+    "descripcion": "Monoposat de F1 pilotado por Valtteri Bottas del equipo Cadillac, temporada 2026 en acción durante carrera"
+  },
+  "verstappen_russell_gp_españa_2024.jpg": {
+    "escuderia": null,
+    "piloto": null,
+    "pais": null,
+    "circuito": null,
+    "año": 2024,
+    "tipo": "coche",
+    "modelo": null,
+    "descripcion": "Monoposat de F1, temporada 2024 en acción durante carrera"
+  },
+  "williams_fw14b_1992.jpg": {
+    "escuderia": "Williams",
+    "piloto": null,
+    "pais": null,
+    "circuito": null,
+    "año": 1992,
+    "tipo": "coche",
+    "modelo": "W14",
+    "descripcion": "Monoposat de F1 W14 del equipo Williams, temporada 1992 en acción durante carrera"
+  }
+}

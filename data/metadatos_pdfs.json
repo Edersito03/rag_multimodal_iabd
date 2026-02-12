@@ -1,0 +1,842 @@
+[
+  {
+    "archivo": "circuito_albert_park.pdf",
+    "categoria": "Circuitos",
+    "subcategoria": "Albert Park",
+    "ruta": "circuitos/circuito_albert_park.pdf"
+  },
+  {
+    "archivo": "circuito_baku.pdf",
+    "categoria": "Circuitos",
+    "subcategoria": "Baku",
+    "ruta": "circuitos/circuito_baku.pdf"
+  },
+  {
+    "archivo": "circuito_barcelona.pdf",
+    "categoria": "Circuitos",
+    "subcategoria": "Barcelona",
+    "ruta": "circuitos/circuito_barcelona.pdf"
+  },
+  {
+    "archivo": "circuito_barein.pdf",
+    "categoria": "Circuitos",
+    "subcategoria": "Barein",
+    "ruta": "circuitos/circuito_barein.pdf"
+  },
+  {
+    "archivo": "circuito_hungaroring.pdf",
+    "categoria": "Circuitos",
+    "subcategoria": "Hungaroring",
+    "ruta": "circuitos/circuito_hungaroring.pdf"
+  },
+  {
+    "archivo": "circuito_interlagos.pdf",
+    "categoria": "Circuitos",
+    "subcategoria": "Interlagos",
+    "ruta": "circuitos/circuito_interlagos.pdf"
+  },
+  {
+    "archivo": "circuito_las_americas.pdf",
+    "categoria": "Circuitos",
+    "subcategoria": "Las Americas",
+    "ruta": "circuitos/circuito_las_americas.pdf"
+  },
+  {
+    "archivo": "circuito_las_vegas.pdf",
+    "categoria": "Circuitos",
+    "subcategoria": "Las Vegas",
+    "ruta": "circuitos/circuito_las_vegas.pdf"
+  },
+  {
+    "archivo": "circuito_madring_madrid.pdf",
+    "categoria": "Circuitos",
+    "subcategoria": "Madring Madrid",
+    "ruta": "circuitos/circuito_madring_madrid.pdf"
+  },
+  {
+    "archivo": "circuito_marina_bay.pdf",
+    "categoria": "Circuitos",
+    "subcategoria": "Marina Bay",
+    "ruta": "circuitos/circuito_marina_bay.pdf"
+  },
+  {
+    "archivo": "circuito_mexico.pdf",
+    "categoria": "Circuitos",
+    "subcategoria": "Mexico",
+    "ruta": "circuitos/circuito_mexico.pdf"
+  },
+  {
+    "archivo": "circuito_miami.pdf",
+    "categoria": "Circuitos",
+    "subcategoria": "Miami",
+    "ruta": "circuitos/circuito_miami.pdf"
+  },
+  {
+    "archivo": "circuito_monaco.pdf",
+    "categoria": "Circuitos",
+    "subcategoria": "Monaco",
+    "ruta": "circuitos/circuito_monaco.pdf"
+  },
+  {
+    "archivo": "circuito_monza.pdf",
+    "categoria": "Circuitos",
+    "subcategoria": "Monza",
+    "ruta": "circuitos/circuito_monza.pdf"
+  },
+  {
+    "archivo": "circuito_qatar.pdf",
+    "categoria": "Circuitos",
+    "subcategoria": "Qatar",
+    "ruta": "circuitos/circuito_qatar.pdf"
+  },
+  {
+    "archivo": "circuito_red_bull_ring.pdf",
+    "categoria": "Circuitos",
+    "subcategoria": "Red Bull Ring",
+    "ruta": "circuitos/circuito_red_bull_ring.pdf"
+  },
+  {
+    "archivo": "circuito_shangai.pdf",
+    "categoria": "Circuitos",
+    "subcategoria": "Shangai",
+    "ruta": "circuitos/circuito_shangai.pdf"
+  },
+  {
+    "archivo": "circuito_spa_francorchamps.pdf",
+    "categoria": "Circuitos",
+    "subcategoria": "Spa Francorchamps",
+    "ruta": "circuitos/circuito_spa_francorchamps.pdf"
+  },
+  {
+    "archivo": "circuito_suzuka.pdf",
+    "categoria": "Circuitos",
+    "subcategoria": "Suzuka",
+    "ruta": "circuitos/circuito_suzuka.pdf"
+  },
+  {
+    "archivo": "circuito_villeneuve.pdf",
+    "categoria": "Circuitos",
+    "subcategoria": "Villeneuve",
+    "ruta": "circuitos/circuito_villeneuve.pdf"
+  },
+  {
+    "archivo": "circuito_yas_marina.pdf",
+    "categoria": "Circuitos",
+    "subcategoria": "Yas Marina",
+    "ruta": "circuitos/circuito_yas_marina.pdf"
+  },
+  {
+    "archivo": "circuito_yeda.pdf",
+    "categoria": "Circuitos",
+    "subcategoria": "Yeda",
+    "ruta": "circuitos/circuito_yeda.pdf"
+  },
+  {
+    "archivo": "circuito_zandvoort.pdf",
+    "categoria": "Circuitos",
+    "subcategoria": "Zandvoort",
+    "ruta": "circuitos/circuito_zandvoort.pdf"
+  },
+  {
+    "archivo": "Escuderia_Alfa_Romeo.pdf",
+    "categoria": "Equipos",
+    "subcategoria": "Alfa Romeo",
+    "ruta": "escuderias/Escuderia_Alfa_Romeo.pdf"
+  },
+  {
+    "archivo": "Escuderia_Alpha_Tauri.pdf",
+    "categoria": "Equipos",
+    "subcategoria": "Alpha Tauri",
+    "ruta": "escuderias/Escuderia_Alpha_Tauri.pdf"
+  },
+  {
+    "archivo": "Escuderia_Alpine.pdf",
+    "categoria": "Equipos",
+    "subcategoria": "Alpine",
+    "ruta": "escuderias/Escuderia_Alpine.pdf"
+  },
+  {
+    "archivo": "Escuderia_Arrows.pdf",
+    "categoria": "Equipos",
+    "subcategoria": "Arrows",
+    "ruta": "escuderias/Escuderia_Arrows.pdf"
+  },
+  {
+    "archivo": "Escuderia_Aston_Martin.pdf",
+    "categoria": "Equipos",
+    "subcategoria": "Aston Martin",
+    "ruta": "escuderias/Escuderia_Aston_Martin.pdf"
+  },
+  {
+    "archivo": "Escuderia_Audi.pdf",
+    "categoria": "Equipos",
+    "subcategoria": "Audi",
+    "ruta": "escuderias/Escuderia_Audi.pdf"
+  },
+  {
+    "archivo": "Escuderia_BAR.pdf",
+    "categoria": "Equipos",
+    "subcategoria": "BAR",
+    "ruta": "escuderias/Escuderia_BAR.pdf"
+  },
+  {
+    "archivo": "Escuderia_BMW.pdf",
+    "categoria": "Equipos",
+    "subcategoria": "BMW",
+    "ruta": "escuderias/Escuderia_BMW.pdf"
+  },
+  {
+    "archivo": "Escuderia_BRM.pdf",
+    "categoria": "Equipos",
+    "subcategoria": "BRM",
+    "ruta": "escuderias/Escuderia_BRM.pdf"
+  },
+  {
+    "archivo": "Escuderia_Benetton.pdf",
+    "categoria": "Equipos",
+    "subcategoria": "Benetton",
+    "ruta": "escuderias/Escuderia_Benetton.pdf"
+  },
+  {
+    "archivo": "Escuderia_Brabham.pdf",
+    "categoria": "Equipos",
+    "subcategoria": "Brabham",
+    "ruta": "escuderias/Escuderia_Brabham.pdf"
+  },
+  {
+    "archivo": "Escuderia_Brawn_GP.pdf",
+    "categoria": "Equipos",
+    "subcategoria": "Brawn GP",
+    "ruta": "escuderias/Escuderia_Brawn_GP.pdf"
+  },
+  {
+    "archivo": "Escuderia_Cadillac.pdf",
+    "categoria": "Equipos",
+    "subcategoria": "Cadillac",
+    "ruta": "escuderias/Escuderia_Cadillac.pdf"
+  },
+  {
+    "archivo": "Escuderia_Caterham.pdf",
+    "categoria": "Equipos",
+    "subcategoria": "Caterham",
+    "ruta": "escuderias/Escuderia_Caterham.pdf"
+  },
+  {
+    "archivo": "Escuderia_Cooper.pdf",
+    "categoria": "Equipos",
+    "subcategoria": "Cooper",
+    "ruta": "escuderias/Escuderia_Cooper.pdf"
+  },
+  {
+    "archivo": "Escuderia_Ferrari.pdf",
+    "categoria": "Equipos",
+    "subcategoria": "Ferrari",
+    "ruta": "escuderias/Escuderia_Ferrari.pdf"
+  },
+  {
+    "archivo": "Escuderia_Force_India.pdf",
+    "categoria": "Equipos",
+    "subcategoria": "Force India",
+    "ruta": "escuderias/Escuderia_Force_India.pdf"
+  },
+  {
+    "archivo": "Escuderia_HRT.pdf",
+    "categoria": "Equipos",
+    "subcategoria": "HRT",
+    "ruta": "escuderias/Escuderia_HRT.pdf"
+  },
+  {
+    "archivo": "Escuderia_Haas.pdf",
+    "categoria": "Equipos",
+    "subcategoria": "Haas",
+    "ruta": "escuderias/Escuderia_Haas.pdf"
+  },
+  {
+    "archivo": "Escuderia_Hesketh.pdf",
+    "categoria": "Equipos",
+    "subcategoria": "Hesketh",
+    "ruta": "escuderias/Escuderia_Hesketh.pdf"
+  },
+  {
+    "archivo": "Escuderia_Honda.pdf",
+    "categoria": "Equipos",
+    "subcategoria": "Honda",
+    "ruta": "escuderias/Escuderia_Honda.pdf"
+  },
+  {
+    "archivo": "Escuderia_Jaguar.pdf",
+    "categoria": "Equipos",
+    "subcategoria": "Jaguar",
+    "ruta": "escuderias/Escuderia_Jaguar.pdf"
+  },
+  {
+    "archivo": "Escuderia_Jordan.pdf",
+    "categoria": "Equipos",
+    "subcategoria": "Jordan",
+    "ruta": "escuderias/Escuderia_Jordan.pdf"
+  },
+  {
+    "archivo": "Escuderia_Larrousse.pdf",
+    "categoria": "Equipos",
+    "subcategoria": "Larrousse",
+    "ruta": "escuderias/Escuderia_Larrousse.pdf"
+  },
+  {
+    "archivo": "Escuderia_Ligier.pdf",
+    "categoria": "Equipos",
+    "subcategoria": "Ligier",
+    "ruta": "escuderias/Escuderia_Ligier.pdf"
+  },
+  {
+    "archivo": "Escuderia_Lola_Mastercard.pdf",
+    "categoria": "Equipos",
+    "subcategoria": "Lola Mastercard",
+    "ruta": "escuderias/Escuderia_Lola_Mastercard.pdf"
+  },
+  {
+    "archivo": "Escuderia_Lotus_F1_Team.pdf",
+    "categoria": "Equipos",
+    "subcategoria": "Lotus F1 Team",
+    "ruta": "escuderias/Escuderia_Lotus_F1_Team.pdf"
+  },
+  {
+    "archivo": "Escuderia_Manor.pdf",
+    "categoria": "Equipos",
+    "subcategoria": "Manor",
+    "ruta": "escuderias/Escuderia_Manor.pdf"
+  },
+  {
+    "archivo": "Escuderia_March.pdf",
+    "categoria": "Equipos",
+    "subcategoria": "March",
+    "ruta": "escuderias/Escuderia_March.pdf"
+  },
+  {
+    "archivo": "Escuderia_Marussia.pdf",
+    "categoria": "Equipos",
+    "subcategoria": "Marussia",
+    "ruta": "escuderias/Escuderia_Marussia.pdf"
+  },
+  {
+    "archivo": "Escuderia_Maserati.pdf",
+    "categoria": "Equipos",
+    "subcategoria": "Maserati",
+    "ruta": "escuderias/Escuderia_Maserati.pdf"
+  },
+  {
+    "archivo": "Escuderia_Matra_Sports.pdf",
+    "categoria": "Equipos",
+    "subcategoria": "Matra Sports",
+    "ruta": "escuderias/Escuderia_Matra_Sports.pdf"
+  },
+  {
+    "archivo": "Escuderia_Mclaren.pdf",
+    "categoria": "Equipos",
+    "subcategoria": "Mclaren",
+    "ruta": "escuderias/Escuderia_Mclaren.pdf"
+  },
+  {
+    "archivo": "Escuderia_Mercedes.pdf",
+    "categoria": "Equipos",
+    "subcategoria": "Mercedes",
+    "ruta": "escuderias/Escuderia_Mercedes.pdf"
+  },
+  {
+    "archivo": "Escuderia_Midland.pdf",
+    "categoria": "Equipos",
+    "subcategoria": "Midland",
+    "ruta": "escuderias/Escuderia_Midland.pdf"
+  },
+  {
+    "archivo": "Escuderia_Minardi.pdf",
+    "categoria": "Equipos",
+    "subcategoria": "Minardi",
+    "ruta": "escuderias/Escuderia_Minardi.pdf"
+  },
+  {
+    "archivo": "Escuderia_Prost.pdf",
+    "categoria": "Equipos",
+    "subcategoria": "Prost",
+    "ruta": "escuderias/Escuderia_Prost.pdf"
+  },
+  {
+    "archivo": "Escuderia_Racing_Bulls.pdf",
+    "categoria": "Equipos",
+    "subcategoria": "Racing Bulls",
+    "ruta": "escuderias/Escuderia_Racing_Bulls.pdf"
+  },
+  {
+    "archivo": "Escuderia_Racing_Point.pdf",
+    "categoria": "Equipos",
+    "subcategoria": "Racing Point",
+    "ruta": "escuderias/Escuderia_Racing_Point.pdf"
+  },
+  {
+    "archivo": "Escuderia_Red_Bull.pdf",
+    "categoria": "Equipos",
+    "subcategoria": "Red Bull",
+    "ruta": "escuderias/Escuderia_Red_Bull.pdf"
+  },
+  {
+    "archivo": "Escuderia_Renault.pdf",
+    "categoria": "Equipos",
+    "subcategoria": "Renault",
+    "ruta": "escuderias/Escuderia_Renault.pdf"
+  },
+  {
+    "archivo": "Escuderia_Sauber.pdf",
+    "categoria": "Equipos",
+    "subcategoria": "Sauber",
+    "ruta": "escuderias/Escuderia_Sauber.pdf"
+  },
+  {
+    "archivo": "Escuderia_Shadow.pdf",
+    "categoria": "Equipos",
+    "subcategoria": "Shadow",
+    "ruta": "escuderias/Escuderia_Shadow.pdf"
+  },
+  {
+    "archivo": "Escuderia_Spyker.pdf",
+    "categoria": "Equipos",
+    "subcategoria": "Spyker",
+    "ruta": "escuderias/Escuderia_Spyker.pdf"
+  },
+  {
+    "archivo": "Escuderia_Stewart.pdf",
+    "categoria": "Equipos",
+    "subcategoria": "Stewart",
+    "ruta": "escuderias/Escuderia_Stewart.pdf"
+  },
+  {
+    "archivo": "Escuderia_Super_Aguri.pdf",
+    "categoria": "Equipos",
+    "subcategoria": "Super Aguri",
+    "ruta": "escuderias/Escuderia_Super_Aguri.pdf"
+  },
+  {
+    "archivo": "Escuderia_Team_Lotus_2010_2011.pdf",
+    "categoria": "Equipos",
+    "subcategoria": "Team Lotus 2010 2011",
+    "ruta": "escuderias/Escuderia_Team_Lotus_2010_2011.pdf"
+  },
+  {
+    "archivo": "Escuderia_Team_Lotus_F1.pdf",
+    "categoria": "Equipos",
+    "subcategoria": "Team Lotus F1",
+    "ruta": "escuderias/Escuderia_Team_Lotus_F1.pdf"
+  },
+  {
+    "archivo": "Escuderia_Toro_Rosso.pdf",
+    "categoria": "Equipos",
+    "subcategoria": "Toro Rosso",
+    "ruta": "escuderias/Escuderia_Toro_Rosso.pdf"
+  },
+  {
+    "archivo": "Escuderia_Toyota.pdf",
+    "categoria": "Equipos",
+    "subcategoria": "Toyota",
+    "ruta": "escuderias/Escuderia_Toyota.pdf"
+  },
+  {
+    "archivo": "Escuderia_Tyrrell.pdf",
+    "categoria": "Equipos",
+    "subcategoria": "Tyrrell",
+    "ruta": "escuderias/Escuderia_Tyrrell.pdf"
+  },
+  {
+    "archivo": "Escuderia_Virgin.pdf",
+    "categoria": "Equipos",
+    "subcategoria": "Virgin",
+    "ruta": "escuderias/Escuderia_Virgin.pdf"
+  },
+  {
+    "archivo": "Escuderia_Williams.pdf",
+    "categoria": "Equipos",
+    "subcategoria": "Williams",
+    "ruta": "escuderias/Escuderia_Williams.pdf"
+  },
+  {
+    "archivo": "Anexo_Equipos_de_Fórmula1.pdf",
+    "categoria": "General",
+    "subcategoria": "General",
+    "ruta": "general/Anexo_Equipos_de_Fórmula1.pdf"
+  },
+  {
+    "archivo": "Anexo_Estructura_de_los_GPS_en_F1.pdf",
+    "categoria": "General",
+    "subcategoria": "General",
+    "ruta": "general/Anexo_Estructura_de_los_GPS_en_F1.pdf"
+  },
+  {
+    "archivo": "Anexo_Pilotos_de_F1.pdf",
+    "categoria": "General",
+    "subcategoria": "General",
+    "ruta": "general/Anexo_Pilotos_de_F1.pdf"
+  },
+  {
+    "archivo": "Anexo_Récords_de_Fórmula1.pdf",
+    "categoria": "General",
+    "subcategoria": "General",
+    "ruta": "general/Anexo_Récords_de_Fórmula1.pdf"
+  },
+  {
+    "archivo": "Anexo_Récords_de_pilotos_de_Fórmula1.pdf",
+    "categoria": "General",
+    "subcategoria": "General",
+    "ruta": "general/Anexo_Récords_de_pilotos_de_Fórmula1.pdf"
+  },
+  {
+    "archivo": "Campeonato_Mundial_de_Constructores_de_Fórmula1.pdf",
+    "categoria": "General",
+    "subcategoria": "General",
+    "ruta": "general/Campeonato_Mundial_de_Constructores_de_Fórmula1.pdf"
+  },
+  {
+    "archivo": "Campeonato_Mundial_de_Pilotos_de_Fórmula1.pdf",
+    "categoria": "General",
+    "subcategoria": "General",
+    "ruta": "general/Campeonato_Mundial_de_Pilotos_de_Fórmula1.pdf"
+  },
+  {
+    "archivo": "Codigo_Deportivo_Internacional.pdf",
+    "categoria": "General",
+    "subcategoria": "General",
+    "ruta": "general/Codigo_Deportivo_Internacional.pdf"
+  },
+  {
+    "archivo": "Derechos_Audiovisuales_En_La_F1.pdf",
+    "categoria": "General",
+    "subcategoria": "General",
+    "ruta": "general/Derechos_Audiovisuales_En_La_F1.pdf"
+  },
+  {
+    "archivo": "Estudio_Economico_Formula1.pdf",
+    "categoria": "General",
+    "subcategoria": "General",
+    "ruta": "general/Estudio_Economico_Formula1.pdf"
+  },
+  {
+    "archivo": "Formula1_Wikipedia.pdf",
+    "categoria": "General",
+    "subcategoria": "General",
+    "ruta": "general/Formula1_Wikipedia.pdf"
+  },
+  {
+    "archivo": "Grandes_Premios_de_F1.pdf",
+    "categoria": "General",
+    "subcategoria": "General",
+    "ruta": "general/Grandes_Premios_de_F1.pdf"
+  },
+  {
+    "archivo": "Guia_Iniciacion_Al_Motorsport.pdf",
+    "categoria": "General",
+    "subcategoria": "General",
+    "ruta": "general/Guia_Iniciacion_Al_Motorsport.pdf"
+  },
+  {
+    "archivo": "Historia-de-la-Formula1.pdf",
+    "categoria": "General",
+    "subcategoria": "General",
+    "ruta": "general/Historia-de-la-Formula1.pdf"
+  },
+  {
+    "archivo": "Marketing_Deportivo_El_Caso_De_La_F1.pdf",
+    "categoria": "General",
+    "subcategoria": "General",
+    "ruta": "general/Marketing_Deportivo_El_Caso_De_La_F1.pdf"
+  },
+  {
+    "archivo": "Motores_de_Fórmula1.pdf",
+    "categoria": "General",
+    "subcategoria": "General",
+    "ruta": "general/Motores_de_Fórmula1.pdf"
+  },
+  {
+    "archivo": "Reglas_De_La_F1_Wikipedia.pdf",
+    "categoria": "General",
+    "subcategoria": "General",
+    "ruta": "general/Reglas_De_La_F1_Wikipedia.pdf"
+  },
+  {
+    "archivo": "Sistemas_De_Puntuacion_En_F1.pdf",
+    "categoria": "General",
+    "subcategoria": "General",
+    "ruta": "general/Sistemas_De_Puntuacion_En_F1.pdf"
+  },
+  {
+    "archivo": "Alain_Prost.pdf",
+    "categoria": "Pilotos",
+    "subcategoria": "Alain Prost",
+    "ruta": "pilotos/Alain_Prost.pdf"
+  },
+  {
+    "archivo": "Ayrton_Senna.pdf",
+    "categoria": "Pilotos",
+    "subcategoria": "Ayrton Senna",
+    "ruta": "pilotos/Ayrton_Senna.pdf"
+  },
+  {
+    "archivo": "Carlos_Sainz.pdf",
+    "categoria": "Pilotos",
+    "subcategoria": "Carlos Sainz",
+    "ruta": "pilotos/Carlos_Sainz.pdf"
+  },
+  {
+    "archivo": "Charles_Leclerc.pdf",
+    "categoria": "Pilotos",
+    "subcategoria": "Charles Leclerc",
+    "ruta": "pilotos/Charles_Leclerc.pdf"
+  },
+  {
+    "archivo": "Felipe_Massa.pdf",
+    "categoria": "Pilotos",
+    "subcategoria": "Felipe Massa",
+    "ruta": "pilotos/Felipe_Massa.pdf"
+  },
+  {
+    "archivo": "Fernando_Alonso.pdf",
+    "categoria": "Pilotos",
+    "subcategoria": "Fernando Alonso",
+    "ruta": "pilotos/Fernando_Alonso.pdf"
+  },
+  {
+    "archivo": "George_Russell.pdf",
+    "categoria": "Pilotos",
+    "subcategoria": "George Russell",
+    "ruta": "pilotos/George_Russell.pdf"
+  },
+  {
+    "archivo": "Gilles_Villeneuve.pdf",
+    "categoria": "Pilotos",
+    "subcategoria": "Gilles Villeneuve",
+    "ruta": "pilotos/Gilles_Villeneuve.pdf"
+  },
+  {
+    "archivo": "Jack_Brabham.pdf",
+    "categoria": "Pilotos",
+    "subcategoria": "Jack Brabham",
+    "ruta": "pilotos/Jack_Brabham.pdf"
+  },
+  {
+    "archivo": "Jackie_Stewart.pdf",
+    "categoria": "Pilotos",
+    "subcategoria": "Jackie Stewart",
+    "ruta": "pilotos/Jackie_Stewart.pdf"
+  },
+  {
+    "archivo": "Jacques_Villeneuve.pdf",
+    "categoria": "Pilotos",
+    "subcategoria": "Jacques Villeneuve",
+    "ruta": "pilotos/Jacques_Villeneuve.pdf"
+  },
+  {
+    "archivo": "Jenson_Button.pdf",
+    "categoria": "Pilotos",
+    "subcategoria": "Jenson Button",
+    "ruta": "pilotos/Jenson_Button.pdf"
+  },
+  {
+    "archivo": "Jochen_Rindt.pdf",
+    "categoria": "Pilotos",
+    "subcategoria": "Jochen Rindt",
+    "ruta": "pilotos/Jochen_Rindt.pdf"
+  },
+  {
+    "archivo": "Juan_Manuel_Fangio.pdf",
+    "categoria": "Pilotos",
+    "subcategoria": "Juan Manuel Fangio",
+    "ruta": "pilotos/Juan_Manuel_Fangio.pdf"
+  },
+  {
+    "archivo": "Kimi_Raikonen.pdf",
+    "categoria": "Pilotos",
+    "subcategoria": "Kimi Raikonen",
+    "ruta": "pilotos/Kimi_Raikonen.pdf"
+  },
+  {
+    "archivo": "Lando_Norris.pdf",
+    "categoria": "Pilotos",
+    "subcategoria": "Lando Norris",
+    "ruta": "pilotos/Lando_Norris.pdf"
+  },
+  {
+    "archivo": "Lewis_Hamilton.pdf",
+    "categoria": "Pilotos",
+    "subcategoria": "Lewis Hamilton",
+    "ruta": "pilotos/Lewis_Hamilton.pdf"
+  },
+  {
+    "archivo": "Max_Verstappen.pdf",
+    "categoria": "Pilotos",
+    "subcategoria": "Max Verstappen",
+    "ruta": "pilotos/Max_Verstappen.pdf"
+  },
+  {
+    "archivo": "Michael_Schumacher.pdf",
+    "categoria": "Pilotos",
+    "subcategoria": "Michael Schumacher",
+    "ruta": "pilotos/Michael_Schumacher.pdf"
+  },
+  {
+    "archivo": "Mika_Hakkinen.pdf",
+    "categoria": "Pilotos",
+    "subcategoria": "Mika Hakkinen",
+    "ruta": "pilotos/Mika_Hakkinen.pdf"
+  },
+  {
+    "archivo": "Nico_Rosberg.pdf",
+    "categoria": "Pilotos",
+    "subcategoria": "Nico Rosberg",
+    "ruta": "pilotos/Nico_Rosberg.pdf"
+  },
+  {
+    "archivo": "Nigel_Mansell.pdf",
+    "categoria": "Pilotos",
+    "subcategoria": "Nigel Mansell",
+    "ruta": "pilotos/Nigel_Mansell.pdf"
+  },
+  {
+    "archivo": "Niki_Lauda.pdf",
+    "categoria": "Pilotos",
+    "subcategoria": "Niki Lauda",
+    "ruta": "pilotos/Niki_Lauda.pdf"
+  },
+  {
+    "archivo": "Oscar_Piastri.pdf",
+    "categoria": "Pilotos",
+    "subcategoria": "Oscar Piastri",
+    "ruta": "pilotos/Oscar_Piastri.pdf"
+  },
+  {
+    "archivo": "Rubens_Barrichello.pdf",
+    "categoria": "Pilotos",
+    "subcategoria": "Rubens Barrichello",
+    "ruta": "pilotos/Rubens_Barrichello.pdf"
+  },
+  {
+    "archivo": "Sebastian_Vettel.pdf",
+    "categoria": "Pilotos",
+    "subcategoria": "Sebastian Vettel",
+    "ruta": "pilotos/Sebastian_Vettel.pdf"
+  },
+  {
+    "archivo": "Sergio_Perez.pdf",
+    "categoria": "Pilotos",
+    "subcategoria": "Sergio Perez",
+    "ruta": "pilotos/Sergio_Perez.pdf"
+  },
+  {
+    "archivo": "Valteri_Bottas.pdf",
+    "categoria": "Pilotos",
+    "subcategoria": "Valteri Bottas",
+    "ruta": "pilotos/Valteri_Bottas.pdf"
+  },
+  {
+    "archivo": "heikki_kovalainen.pdf",
+    "categoria": "Pilotos",
+    "subcategoria": "heikki kovalainen",
+    "ruta": "pilotos/heikki_kovalainen.pdf"
+  },
+  {
+    "archivo": "Temporada_2010_F1.pdf",
+    "categoria": "Temporada",
+    "subcategoria": "2010",
+    "ruta": "temporadas/Temporada_2010_F1.pdf"
+  },
+  {
+    "archivo": "Temporada_2011_F1.pdf",
+    "categoria": "Temporada",
+    "subcategoria": "2011",
+    "ruta": "temporadas/Temporada_2011_F1.pdf"
+  },
+  {
+    "archivo": "Temporada_2012_F1.pdf",
+    "categoria": "Temporada",
+    "subcategoria": "2012",
+    "ruta": "temporadas/Temporada_2012_F1.pdf"
+  },
+  {
+    "archivo": "Temporada_2013_F1.pdf",
+    "categoria": "Temporada",
+    "subcategoria": "2013",
+    "ruta": "temporadas/Temporada_2013_F1.pdf"
+  },
+  {
+    "archivo": "Temporada_2014_F1.pdf",
+    "categoria": "Temporada",
+    "subcategoria": "2014",
+    "ruta": "temporadas/Temporada_2014_F1.pdf"
+  },
+  {
+    "archivo": "Temporada_2015_F1.pdf",
+    "categoria": "Temporada",
+    "subcategoria": "2015",
+    "ruta": "temporadas/Temporada_2015_F1.pdf"
+  },
+  {
+    "archivo": "Temporada_2016_F1.pdf",
+    "categoria": "Temporada",
+    "subcategoria": "2016",
+    "ruta": "temporadas/Temporada_2016_F1.pdf"
+  },
+  {
+    "archivo": "Temporada_2017_F1.pdf",
+    "categoria": "Temporada",
+    "subcategoria": "2017",
+    "ruta": "temporadas/Temporada_2017_F1.pdf"
+  },
+  {
+    "archivo": "Temporada_2018_F1.pdf",
+    "categoria": "Temporada",
+    "subcategoria": "2018",
+    "ruta": "temporadas/Temporada_2018_F1.pdf"
+  },
+  {
+    "archivo": "Temporada_2019_F1.pdf",
+    "categoria": "Temporada",
+    "subcategoria": "2019",
+    "ruta": "temporadas/Temporada_2019_F1.pdf"
+  },
+  {
+    "archivo": "Temporada_2020_F1.pdf",
+    "categoria": "Temporada",
+    "subcategoria": "2020",
+    "ruta": "temporadas/Temporada_2020_F1.pdf"
+  },
+  {
+    "archivo": "Temporada_2021_F1.pdf",
+    "categoria": "Temporada",
+    "subcategoria": "2021",
+    "ruta": "temporadas/Temporada_2021_F1.pdf"
+  },
+  {
+    "archivo": "Temporada_2022_F1.pdf",
+    "categoria": "Temporada",
+    "subcategoria": "2022",
+    "ruta": "temporadas/Temporada_2022_F1.pdf"
+  },
+  {
+    "archivo": "Temporada_2023_F1.pdf",
+    "categoria": "Temporada",
+    "subcategoria": "2023",
+    "ruta": "temporadas/Temporada_2023_F1.pdf"
+  },
+  {
+    "archivo": "Temporada_2024_F1.pdf",
+    "categoria": "Temporada",
+    "subcategoria": "2024",
+    "ruta": "temporadas/Temporada_2024_F1.pdf"
+  },
+  {
+    "archivo": "Temporada_2025_F1.pdf",
+    "categoria": "Temporada",
+    "subcategoria": "2025",
+    "ruta": "temporadas/Temporada_2025_F1.pdf"
+  },
+  {
+    "archivo": "Temporada_2026_F1.pdf",
+    "categoria": "Temporada",
+    "subcategoria": "2026",
+    "ruta": "temporadas/Temporada_2026_F1.pdf"
+  }
+]

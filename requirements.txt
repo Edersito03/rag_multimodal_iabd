@@ -1,0 +1,72 @@
+# Base de datos vectorial
+chromadb
+
+# Modelos de embeddings
+sentence-transformers
+
+# Cliente para OpenRouter (compatible con API OpenAI)
+openai
+
+#Cliente para Groq - Por si OpenRouter está ocupadp
+groq
+
+# Dependencias de transformers (necesario para Qwen)
+transformers
+torch
+tokenizers
+
+# Utilidades
+numpy
+python-dotenv
+pandas
+
+# Opcional: para progress bars bonitas
+tqdm
+
+#Frontend
+streamlit
+
+#FastApi
+fastapi
+uvicorn
+
+#visualizaciones
+matplotlib
+umap-learn
+seaborn
+
+#librerías
+scikit-learn
+
+#Busquedas 
+rank_bm25
+
+# --- Base (chunking + RAG) ---
+langchain
+langchain-core
+langchain-text-splitters
+
+#Cargar PDF
+PyMuPDF
+pdfplumber  
+
+#LangChain
+langchain-chroma
+langchain-openai
+
+
+#Grafos
+langgraph
+neo4j
+pyvis
+
+#Otros loaders
+pymupdf4llm
+
+# ============================================================
+# INSTALACIÓN:
+# pip install -r requirements.txt
+# 
+# pip uninstall torch torchvision torchaudio -y
+# para gpu: pip install torch torchvision torchaudio --index-url https://download.pytorch.org/whl/cu118
+# ============================================================
